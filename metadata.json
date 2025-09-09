@@ -1,0 +1,7 @@
+{
+  "name": "Style It Yourself!",
+  "description": "An AI-powered application that uses a base image of a person and multiple style images of clothing to generate new virtual try-on images.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
